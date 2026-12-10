@@ -1,0 +1,13 @@
+{
+  "name": "fullstack-bakylau2",
+  "version": "1.0.0",
+  "description": "Task manager without PostgreSQL; JSON file storage",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
